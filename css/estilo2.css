@@ -1,0 +1,97 @@
+*{
+    margin: 5px;
+    padding: 5px;
+}
+body{
+    background-color: aqua;
+}
+.Padre{
+    background-color: rgb(236, 181, 0);
+    padding: 7px;
+    width: auto;
+    height: 450px;
+}
+.Titulo{
+    background-color: crimson;
+}
+.Menu{
+    background-color: cornflowerblue;
+}
+.Contenido{
+    background-color: brown;
+    width: auto;
+    height: 320px;
+}
+.Pie{
+    background-color: aqua;
+}
+.c1{
+    background-color: rgb(5, 70, 70);
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    /*  top: 50px;
+    left: 100px; */
+    bottom: 50px;
+    right: 50px;
+}
+.c2{
+    background-color: aquamarine;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 100px;
+    right: 100px;
+}
+.c3{
+    background-color: beige;
+    width: 50px;
+    height: 50px;
+    position: relative;
+    top: 50px;}
+.c4{
+    background-color: blueviolet;
+    width: 50px;
+    height: 50px;
+    /* position: relative; */
+    position: sticky;
+    top: 150px;
+}
+.c22{
+    background-color: blue;
+    position: absolute;
+    width: 25px;
+    height: 25px;
+}
+.b1{
+    background-color: yellow;
+    width: 300px;
+    height: 250px;
+    position: absolute;
+    top: 150px;
+    right: 150px;
+}
+.bb1{
+    background-color: rgb(0, 0, 0);
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50px;
+    right: 50px;   
+}
+.bb2{
+    background-color: rgb(0, 0, 0);
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50px;
+    right: 200px; 
+}
+.bb3{
+    background-color: rgb(0, 0, 0);
+    width: 200px;
+    height: 50px;
+    position: absolute;
+    top: 150px;
+    right: 50px; 
+}
